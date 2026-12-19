@@ -1,0 +1,66 @@
+[
+  {
+    "symbol": "NVDA",
+    "sector": "Technology",
+    "quantity": 15,
+    "purchase_price": 88.50,
+    "total_invested": 1327.50,
+    "purchase_date": "2024-03-18"
+  },
+  {
+    "symbol": "NVDA",
+    "sector": "Technology",
+    "quantity": 10,
+    "purchase_price": 124.20,
+    "total_invested": 1242.00,
+    "purchase_date": "2024-10-09"
+  },
+  {
+    "symbol": "MSFT",
+    "sector": "Technology",
+    "quantity": 12,
+    "purchase_price": 385.00,
+    "total_invested": 4620.00,
+    "purchase_date": "2024-01-22"
+  },
+  {
+    "symbol": "LLY",
+    "sector": "Healthcare",
+    "quantity": 4,
+    "purchase_price": 760.50,
+    "total_invested": 3042.00,
+    "purchase_date": "2024-05-14"
+  },
+  {
+    "symbol": "JPM",
+    "sector": "Financials",
+    "quantity": 18,
+    "purchase_price": 195.40,
+    "total_invested": 3517.20,
+    "purchase_date": "2024-04-03"
+  },
+  {
+    "symbol": "AMZN",
+    "sector": "Consumer Discretionary",
+    "quantity": 20,
+    "purchase_price": 178.25,
+    "total_invested": 3565.00,
+    "purchase_date": "2024-06-11"
+  },
+  {
+    "symbol": "NEE",
+    "sector": "Utilities",
+    "quantity": 35,
+    "purchase_price": 72.80,
+    "total_invested": 2548.00,
+    "purchase_date": "2024-07-19"
+  },
+  {
+    "symbol": "CAT",
+    "sector": "Industrials",
+    "quantity": 8,
+    "purchase_price": 345.00,
+    "total_invested": 2760.00,
+    "purchase_date": "2024-09-04"
+  }
+]
